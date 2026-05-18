@@ -10,7 +10,7 @@ export class ReplacesController {
 
   /**
    * This method is an HTTP POST endpoint that receives a payload, validates it against a schema, and then uses the ReplacesService to perform a replacement operation on the payload. If the payload is invalid according to the schema, it throws a BadRequestException.
-   * @param payload
+   * @param payload JSON object
    * @returns ReplaceResponseDto which contains the object that has been processed, the number of replacements made, and whether the replacement process was stopped due to reaching a predefined limit.
    */
   @Post()

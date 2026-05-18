@@ -31,14 +31,12 @@ describe('ReplacesController', () => {
   it('when a valid payload is provided then return transformed payload with metadata', () => {
     const payload = { pet: 'dog' };
     const expectedResponse: ReplaceResponseDto = {
-      result: { pet: 'dog' },
+      result: { pet: 'cat' },
       replacements: 1,
       stopped: false,
     };
 
-    jest
-      .spyOn(replacesService, 'replaceValues')
-      .mockReturnValue(expectedResponse);
+    mockService.replaceValues.mockReturnValue(expectedResponse);
 
     const response = controller.replaceValues(payload);
 
